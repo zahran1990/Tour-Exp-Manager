@@ -1,0 +1,17 @@
+{
+  "name": "Tour Exp Manager",
+  "short_name": "Tour Exp",
+  "description": "Expense Manager for Tour Trip",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
